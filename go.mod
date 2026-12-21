@@ -1,10 +1,10 @@
 module github.com/plexusone/graphfs
 
-go 1.24.0
+go 1.25.9
 
 require (
 	github.com/spf13/cobra v1.10.2
-	gonum.org/v1/gonum v0.17.0
+	gonum.org/v1/gonum v0.18.0
 )
 
 require (
